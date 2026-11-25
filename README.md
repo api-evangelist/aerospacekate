@@ -66,7 +66,7 @@
 
 Aerospace Kate (航天凯特) is the trading name of Chengdu Aerospace Kate Mechanical & Electrical Technology Co., Ltd. (成都航天凯特机电科技有限公司), a Chinese high-precision servo drive manufacturer founded in 2017 in Pidu District, Chengdu, Sichuan. A national high-tech and state-designated "little giant" specialized-and-innovative enterprise with roughly 200 staff (over half in R&D) and 210+ registered IP rights, it builds fully domestically-sourced servo drivers spanning 15V to 800V (KTSD, 蜀芯, 蓉驭 and 锦驱 series), KTMT hollow-cup motors, underwater thrusters and electric actuators, phased-array antenna steering gear, and the 灵捷 (Lingjie) line of robot joint modules, collaborative arms, quadruped robots and humanoid platforms. A second line covers optoelectronic detection — panoramic detectors, maritime search lights and airport runway FOD detection. The product is physical hardware; Aerospace Kate publishes no API, SDK, developer portal or machine-readable contract of any kind.
 
-**Areas:** Company · Manufacturing · Robotics · Industrial Automation · Motion Control · Aerospace · Defense · Hardware · China · No Developer Program
+**Areas:** Company · Manufacturing · Robotics · Industrial Automation · Motion Control · Aerospace · Defense · Hardware · China
 
 ## Aerospace Kate on APIs.io
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aerospacekate Domain Security](https://apis.io/security/aerospacekate/aerospacekate-domain-security/)
+- [Aerospace Kate Domain Security](https://apis.io/security/aerospacekate/aerospacekate-domain-security/)
 
 ## Where to find this API
 
@@ -92,7 +92,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 4.5** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.6** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -126,8 +126,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aerospacekate/](https://apis.io/providers/aerospacekate/).
 
